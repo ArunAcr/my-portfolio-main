@@ -18,11 +18,11 @@ const ContactUs = () => {
                 whileInView="onscreen"
                 variants={tagVariants}
                 className={`text-center text-white mb-4 font-semibold`}>{profileInfo.address}</motion.p>
-                <motion.p
+                <motion.a
                 initial="offscreen"
                 whileInView="onscreen"
                 variants={tagVariants}
-                className={`text-center text-white mb-4 font-semibold`}>{profileInfo.phone}</motion.p>
+                className={`text-center text-white mb-4 font-semibold`}>{profileInfo.phone}</motion.a>
                 <motion.a
                 initial="offscreen"
                 whileInView="onscreen"

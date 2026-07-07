@@ -12,6 +12,9 @@ import {
     TailwindCSS,
     figma,
     photoshop,
+    python,
+    NextJS,
+    AWS,
 
 } from "@assets/index"
 
@@ -80,5 +83,20 @@ export const mySkills = [
         key: 13,
         icon: photoshop,
         name: 'Adobe Photoshop'
+    },
+    {
+        key: 14,
+        icon: python,
+        name: 'Python'
+    },
+    {
+        key: 14,
+        icon: NextJS,
+        name: 'Next Jss'
+    },
+    {
+        key: 15,
+        icon: AWS,
+        name: 'Next Jss'
     },
 ]

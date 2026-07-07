@@ -13,6 +13,11 @@ import Sass from './Skills/Sass.png'
 import MaterialUI from './Skills/MaterialUI.png'
 import figma from './Skills/figma.png'
 import photoshop from './Skills/photoshop.png'
+import python from './Skills/Python.webp'
+import NextJS from './Skills/nextjs-logo.jpg'
+import AWS from './Skills/aws-icon.webp'
+
+
 
 import Pro1 from './Projects/Project1.webp'
 import Pro2 from './Projects/Project2.webp'
@@ -24,8 +29,11 @@ import Pro7 from './Projects/Project7.webp'
 import Pro8 from './Projects/Project8.webp'
 import Pro9 from './Projects/Project9.webp'
 import Pro10 from './Projects/Project10.webp'
+import Pro11 from './Projects/Project11.webp'
+import Pro12 from './Projects/Project12.webp'
+import Pro13 from './Projects/Project13.webp'
 
-import resume from './arun-resume_.pdf'
+import resume from './Arunkumar_Resume_2026.pdf'
 
 export {
     profile,
@@ -44,6 +52,9 @@ export {
     MaterialUI,
     figma,
     photoshop,
+    python,
+    NextJS,
+    AWS,
 
     Pro1,
     Pro2,
@@ -55,4 +66,7 @@ export {
     Pro8,
     Pro9,
     Pro10,
+    Pro11,
+    Pro12,
+    Pro13,
 }
