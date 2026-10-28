@@ -33,7 +33,8 @@ const Hero = () => {
                 variants={leftVariants}
                 className='flex items-center flex-col justify-center md:justify-start gap-6 md:mt-24 mb-10 absolute top-2/4 left-4 -translate-y-2/4 '>
                 <div className='w-[1px] h-20 bg-white'></div>
-                <span className='cursor-pointer text-2xl'><FaGithub color='white' /></span>
+                <span className='cursor-pointer text-2xl'>
+                <a href='https://github.com/ArunAcr' target='_blank' className='cursor-pointer text-2xl'><FaGithub color='white' /></a></span>
                 <a href='https://www.linkedin.com/in/arun-kumar-b3a2741a1/' target='_blank' className='cursor-pointer text-2xl'><FaLinkedin color='white' /></a>
             </motion.div>
         </section>

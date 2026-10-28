@@ -9,7 +9,7 @@ const Navbar = () => {
         <div className="flex justify-between items-center gap-4 lg:flex md:grid md:grid-cols-2 md:gap-4">
           <Button text="Resume"/>
           <a
-                href="tel:9159947106"
+                href="tel:+971 553663403"
                 className={`py-2 px-6 bg-blue-gradient font-bold text-dimwhite rounded-[10px] outline-none ${styles} hover:text-black transition-colors duration-500`}>
                Contact
             </a>

@@ -33,7 +33,7 @@ import Pro11 from './Projects/Project11.webp'
 import Pro12 from './Projects/Project12.webp'
 import Pro13 from './Projects/Project13.webp'
 
-import resume from './Arunkumar_Resume_2026.pdf'
+import resume from './Arunkumar_cv.pdf'
 
 export {
     profile,
