@@ -3,11 +3,11 @@ const profileInfo = {
     des: 'Senior Frontend Developer',
     aboutme: "I'm a Frontend Developer with 5.5+ years of experience building fast, responsive, and production-ready web products across EdTech, FinTech, and SaaS from pixel-perfect Figma-to-code conversions and CMS-driven platforms to REST API integrations, AWS deployments, and payment gateway setups. My go-to stack is React.js and Next.js, though I'm equally comfortable in Vue.js and Node.js. Beyond the code, I've partnered closely with design, marketing, and product teams to deliver landing pages, email templates, and ad creatives that actually convert, and I'm currently levelling up in DevOps and AWS cloud infrastructure.",
     para: "Frontend Developer with 5.5+ years of experience building responsive, production-ready web apps across EdTech, FinTech, and SaaS. Proficient in React.js, Next.js, Vue.js, and Node.js with hands-on expertise in REST API integration, Figma-to-code conversion, and AWS deployments.",
-    address: 'Dubai, UAE.',
-    phone: '+971 553663403',
+    address: 'Bengaluru, Karnataka, India.',
+    phone: '+91 9159947106',
     email: 'arunkumaracr2908@gmail.com'
 }
-
+    
 const exp = [
     {
         key: 1,
